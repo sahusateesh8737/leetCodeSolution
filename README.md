@@ -261,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/sahusateesh8737/leetCodeSolution/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/sahusateesh8737/leetCodeSolution/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/sahusateesh8737/leetCodeSolution/tree/master/0219-contains-duplicate-ii) |
+| [0242-valid-anagram](https://github.com/sahusateesh8737/leetCodeSolution/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/sahusateesh8737/leetCodeSolution/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sahusateesh8737/leetCodeSolution/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0380-insert-delete-getrandom-o1](https://github.com/sahusateesh8737/leetCodeSolution/tree/master/0380-insert-delete-getrandom-o1) |
@@ -422,6 +423,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0164-maximum-gap](https://github.com/sahusateesh8737/leetCodeSolution/tree/master/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/sahusateesh8737/leetCodeSolution/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/sahusateesh8737/leetCodeSolution/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/sahusateesh8737/leetCodeSolution/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/sahusateesh8737/leetCodeSolution/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sahusateesh8737/leetCodeSolution/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0436-find-right-interval](https://github.com/sahusateesh8737/leetCodeSolution/tree/master/0436-find-right-interval) |
@@ -480,6 +482,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/sahusateesh8737/leetCodeSolution/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/sahusateesh8737/leetCodeSolution/tree/master/0032-longest-valid-parentheses) |
 | [0115-distinct-subsequences](https://github.com/sahusateesh8737/leetCodeSolution/tree/master/0115-distinct-subsequences) |
+| [0242-valid-anagram](https://github.com/sahusateesh8737/leetCodeSolution/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/sahusateesh8737/leetCodeSolution/tree/master/0257-binary-tree-paths) |
 | [0301-remove-invalid-parentheses](https://github.com/sahusateesh8737/leetCodeSolution/tree/master/0301-remove-invalid-parentheses) |
 | [0392-is-subsequence](https://github.com/sahusateesh8737/leetCodeSolution/tree/master/0392-is-subsequence) |
